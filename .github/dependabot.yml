@@ -1,0 +1,10 @@
+# Weekly dependency updates, grouped into one pull request per ecosystem.
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      pip:
+        patterns: ["*"]
